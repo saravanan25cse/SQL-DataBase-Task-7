@@ -1,0 +1,10 @@
+SELECT * FROM students1
+WHERE department = 'CSE';
+
+
+SELECT * FROM students1
+WHERE skills LIKE '%SQL%';
+
+
+SELECT * FROM students1
+WHERE is_active = 1 AND marks >= 90;
