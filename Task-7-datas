@@ -1,0 +1,32 @@
+DROP TABLE IF EXISTS students1;
+
+CREATE TABLE students1 (
+    id INTEGER,
+    name TEXT,
+    department TEXT,
+    marks INTEGER,
+    is_active BOOLEAN,
+    skills TEXT
+);
+
+INSERT INTO students1 VALUES
+(1, 'Arun', 'CSE', 95, 1, 'Java, SQL'),
+(2, 'Bala', 'ECE', 78, 1, 'Python, HTML'),
+(3, 'Divya', 'IT', 88, 0, 'C, SQL'),
+(4, 'Kumar', 'CSE', 92, 1, 'Java, Python'),
+(5, 'Priya', 'ECE', 85, 0, 'HTML, CSS'),
+(6, 'Sanjay', 'CSE', 76, 1, 'SQL, C'),
+(7, 'Nithya', 'IT', 98, 1, 'Python, SQL'),
+(8, 'Karthik', 'CSE', 91, 0, 'Java, HTML'),
+(9, 'Meena', 'ECE', 89, 1, 'C, CSS'),
+(10, 'Ravi', 'IT', 94, 1, 'Java, SQL');
+
+CREATE INDEX idx1_department
+ON students1(department);
+
+CREATE INDEX idx1_skills
+ON students1(skills);
+
+CREATE INDEX idx1_active
+ON students1(marks)
+WHERE is_active = 1;
